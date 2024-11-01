@@ -26,7 +26,7 @@ This wiki is structured as follows:
 | Supporting Contributors  | Eileen Kühn   | [GitHub](https://github.com/eileen-kuehn), [KIT Profile](https://www-kseta.ttp.kit.edu/fellows/Eileen.Kuehn/)        |
 | Supporting Contributors  | Max Kühn      | [GitHub](https://github.com/maxfischer2781)                                                                          |
 
-# other Contributors
+### Other Contributors
 
 | Contributor                                               | Role                                       | Contribution                                      |
 |-----------------------------------------------------------|--------------------------------------------|---------------------------------------------------|
