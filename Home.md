@@ -17,11 +17,22 @@ This wiki is structured as follows:
 
 ## Contributors
 
+### Leading
+
 | Role                     | Name          | Links                                                                                                                |
 |--------------------------|---------------|----------------------------------------------------------------------------------------------------------------------|
 | Project Lead             | Leon Kaiser   | [ORCID](https://orcid.org/0009-0000-4735-2044), [GitHub](https://github.com/xleonplayz)                              |
 | Inquiries and Management | Raul Nieli    | [Email](mailto:raul.nieli@lilyqml.de)                                                                                |
 | Supporting Contributors  | Eileen Kühn   | [GitHub](https://github.com/eileen-kuehn), [KIT Profile](https://www-kseta.ttp.kit.edu/fellows/Eileen.Kuehn/)        |
 | Supporting Contributors  | Max Kühn      | [GitHub](https://github.com/maxfischer2781)                                                                          |
+
+# other Contributors
+
+| Contributor                                               | Role                                       | Contribution                                      |
+|-----------------------------------------------------------|--------------------------------------------|---------------------------------------------------|
+| [Clausia](https://github.com/clausia)                     | Support in Development                     | General development support                       |
+| [MrGilli](https://github.com/orgs/LILY-QML/people/MrGilli) | Support in Quplexity DML Version           | [Quplexity DML Development](https://github.com/MrGilli?tab=repositories) |
+| [Supercabb](https://github.com/orgs/LILY-QML/people/Supercabb) | Support in Code Development                | Codebase contributions                            |
+| [Userlenn](https://github.com/userlenn)                   | Support in Code Development                | Codebase contributions                            |
 
 
