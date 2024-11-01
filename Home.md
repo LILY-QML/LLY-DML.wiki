@@ -1,7 +1,7 @@
 
 ![DML-removebg-preview (1)](https://github.com/user-attachments/assets/2b6d0eba-8297-4f34-8cf3-c9a261f9e17e)
 
-# # Welcome to LLY-DML WIKI
+# Welcome to LLY-DML WIKI
 
 **LLY-DML** is part of the [**LILY Project**](https://www.lilyqml.de) and focuses on optimization parameter-based quantum circuits. It enhances the efficiency of quantum algorithms by fine-tuning parameters of quantum gates. **DML** stands for **Differentiable Machine Learning**, emphasizing the use of gradient-based optimization techniques to improve the performance of quantum circuits.
 
