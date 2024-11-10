@@ -1,4 +1,4 @@
-# Code Description
+
 
 This document provides an overview of the code and the associated files of the project. The files are organized by their directory.
 
