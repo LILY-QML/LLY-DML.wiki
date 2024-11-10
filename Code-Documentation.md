@@ -1,8 +1,8 @@
-# Code Beschreibung
+# Code Description
 
-In diesem Dokument finden Sie eine Übersicht über den Code und die zugehörigen Dateien des Projekts. Die Dateien sind nach ihrem Verzeichnis organisiert.
+This document provides an overview of the code and the associated files of the project. The files are organized by their directory.
 
-## Verzeichnisstruktur
+## Directory Structure
 
 ```
 ├── all.py
@@ -24,30 +24,30 @@ In diesem Dokument finden Sie eine Übersicht über den Code und die zugehörige
     └── test_reader.py
 ```
 
-## Dateien und Beschreibungen
+## Files and Descriptions
 
-### Hauptverzeichnis
+### Main Directory
 
-- **all.py**: Hauptskript des Projekts.
+- **all.py**: Main script of the project.
 
 ### Helper
 
-- **extractor.py**: Enthält Funktionen zum Extrahieren von Daten.
-- **[qubit.py](https://github.com/LILY-QML/LLY-DML/wiki/Qubit)**: Modul zur Darstellung und Manipulation von Qubits.
+- **extractor.py**: Contains functions for data extraction.
+- **[qubit.py](https://github.com/LILY-QML/LLY-DML/wiki/Qubit)**: Module for representation and manipulation of qubits.
 
 ### Src
 
-- **circuit.py**: Implementiert die Schaltkreise für Quantenberechnungen.
-- **[data.py](https://github.com/LILY-QML/LLY-DML/wiki/Data)**: Beinhaltet Datensatzstrukturen und -methoden.
-- **evaluation.py**: Funktionen zur Auswertung der Ergebnisse.
-- **interpreter.py**: Interpretiert die Eingaben und steuert die Ausführung.
-- **[optimizer.py](https://github.com/LILY-QML/LLY-DML/wiki/Optimizer)**: Modul zur Optimierung von Quantenalgorithmen.
-- **[reader.py](https://github.com/LILY-QML/LLY-DML/wiki/Reader)**: Liest und verarbeitet Eingabedaten.
-- **visual.py**: Visualisiert Daten und Ergebnisse.
+- **circuit.py**: Implements quantum computation circuits.
+- **[data.py](https://github.com/LILY-QML/LLY-DML/wiki/Data)**: Contains data structures and methods.
+- **evaluation.py**: Provides functions for result evaluation.
+- **interpreter.py**: Interprets inputs and manages execution flow.
+- **[optimizer.py](https://github.com/LILY-QML/LLY-DML/wiki/Optimizer)**: Module for quantum algorithm optimization.
+- **[reader.py](https://github.com/LILY-QML/LLY-DML/wiki/Reader)**: Reads and processes input data.
+- **visual.py**: Visualizes data and results.
 
 ### Test
 
-- **optimize.py**: Testet die Optimierungsfunktionen.
-- **test_data.py**: Unit Tests für das Datenmodul.
-- **test_optimize.py**: Testet die Optimierungsalgorithmen.
-- **test_reader.py**: Testet die Lesefunktionen des Readers.
+- **optimize.py**: Tests the optimization functions.
+- **test_data.py**: Unit tests for the data module.
+- **test_optimize.py**: Tests the optimization algorithms.
+- **test_reader.py**: Tests the reader functions.
