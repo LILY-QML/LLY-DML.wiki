@@ -38,6 +38,7 @@ This document provides an overview of the code and the associated files of the p
 ### Src
 
 - **circuit.py**: Implements quantum computation circuits.
+- **[console.py](https://github.com/LILY-QML/LLY-DML/wiki/console.py)**: Contains Console Management
 - **[data.py](https://github.com/LILY-QML/LLY-DML/wiki/Data)**: Contains data structures and methods.
 - **evaluation.py**: Provides functions for result evaluation.
 - **interpreter.py**: Interprets inputs and manages execution flow.
