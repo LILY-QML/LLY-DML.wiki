@@ -3,7 +3,6 @@ The `Console` class is part of the LILY-QML project, developed by Leon Kaiser, a
 
 ## Overview
 - **Project**: LILY-QML
-- **Module**: LLY-DML
 - **Version**: 2.0.0
 - **Author**: Leon Kaiser
 - **Contact**: [info@lilyqml.de](mailto:info@lilyqml.de)
